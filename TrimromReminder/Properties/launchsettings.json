@@ -4,7 +4,7 @@
     "TrimromReminder": {
       "commandName": "Project",
       "environmentVariables": {
-        "ELKS_USERNAME": "username",
+        "ELKS_USERNAME": "Testbruker",
         "ELKS_PASSWORD": "password",
         "ELKS_DRYRUN": "false"
       }
