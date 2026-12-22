@@ -1,0 +1,13 @@
+
+{
+  "profiles": {
+    "TrimromReminder": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "ELKS_USERNAME": "username",
+        "ELKS_PASSWORD": "password",
+        "ELKS_DRYRUN": "false"
+      }
+    }
+  }
+}
