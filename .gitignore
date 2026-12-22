@@ -485,7 +485,7 @@ $RECYCLE.BIN/
 Vaskeliste.json
 
 # Lokale API-opplysninger
-Properties/launchSettings.json
+# **/Properties/launchsettings.json
 
 # SMS-logg
 smslog.json
