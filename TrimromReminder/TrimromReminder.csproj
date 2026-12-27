@@ -7,9 +7,12 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
+ 
+<ItemGroup>
     <None Update="Vaskeliste.json"
-    CopyToOutputDirectory="PreserveNewest" />
-  </ItemGroup>
+          CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="Never" />
+</ItemGroup>
+
 
 </Project>

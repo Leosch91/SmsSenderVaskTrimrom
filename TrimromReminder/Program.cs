@@ -18,7 +18,7 @@ int year = ISOWeek.GetYear(today);
 try
 {
     //Finn ukens ansvarlige
-    string schedulePath = Path.Combine(AppContext.BaseDirectory,"VaskelisteTest.json");
+    string schedulePath = Path.Combine(AppContext.BaseDirectory,"Vaskeliste.json");
 
     CleaningSchedule schedule = new CleaningSchedule(schedulePath);
     CleaningAssignment? person = schedule.GetCurrentAssignment();
